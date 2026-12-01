@@ -1,0 +1,4 @@
+*.pdf binary
+outputs/figures/* linguist-generated=true
+outputs/*.csv linguist-generated=true
+outputs/*.json linguist-generated=true

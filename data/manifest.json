@@ -1,0 +1,23 @@
+{
+  "as_of": "2026-12-02",
+  "retrieved_at_utc": "2026-12-01T16:18:29.408760+00:00",
+  "license": "CC BY 4.0; attribution: Department of Statistics Malaysia via OpenDOSM",
+  "datasets": {
+    "lfs_month": {
+      "url": "https://storage.dosm.gov.my/labour/lfs_month.csv",
+      "catalogue": "https://open.dosm.gov.my/data-catalogue/lfs_month",
+      "sha256": "bf281b1529cbbafd175e9bd7dd696fea67a215db10b70e53f8f169d3e8b0811f",
+      "rows": 201,
+      "first_observation": "2010-01-01",
+      "latest_observation": "2026-09-01"
+    },
+    "lfs_month_youth": {
+      "url": "https://storage.dosm.gov.my/labour/lfs_month_youth.csv",
+      "catalogue": "https://open.dosm.gov.my/data-catalogue/lfs_month_youth",
+      "sha256": "cd46cb132fdeaf6703f143924c5b9283df55db318dc75722f0578b8a88d588c5",
+      "rows": 126,
+      "first_observation": "2016-01-01",
+      "latest_observation": "2026-06-01"
+    }
+  }
+}

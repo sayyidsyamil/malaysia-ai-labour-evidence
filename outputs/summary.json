@@ -1,0 +1,67 @@
+{
+  "as_of": "2026-12-02",
+  "method": "Descriptive complete-case monthly alignment; no causal AI estimate",
+  "overall_latest": {
+    "date": "2026-09-01",
+    "u_rate": 2.9,
+    "lf": 17402.7,
+    "lf_employed": 16889.5,
+    "lf_unemployed": 513.2
+  },
+  "youth_latest": {
+    "date": "2026-06-01",
+    "u_rate_15_24": 10.2,
+    "u_rate_15_30": 6.3,
+    "unemployed_15_24": 292.2,
+    "unemployed_15_30": 400.8
+  },
+  "latest_common": {
+    "date": "2026-06-01",
+    "u_rate": 3.0,
+    "lf": 17344.9,
+    "lf_employed": 16827.1,
+    "lf_unemployed": 517.8,
+    "u_rate_15_24": 10.2,
+    "u_rate_15_30": 6.3,
+    "unemployed_15_24": 292.2,
+    "unemployed_15_30": 400.8,
+    "youth_total_gap_pp": 7.2
+  },
+  "prior_year_same_month": {
+    "date": "2025-06-01",
+    "u_rate": 3.0,
+    "lf": 17185.9,
+    "lf_employed": 16664.2,
+    "lf_unemployed": 521.7,
+    "u_rate_15_24": 10.2,
+    "u_rate_15_30": 6.2,
+    "unemployed_15_24": 297.5,
+    "unemployed_15_30": 396.8,
+    "youth_total_gap_pp": 7.2
+  },
+  "aligned_months": 126,
+  "overall_months": 201,
+  "youth_months": 126,
+  "source_tail_difference_months": 3,
+  "half_years": [
+    {
+      "year": 2025,
+      "months": 6,
+      "overall_mean_rate": 3.083333,
+      "youth_mean_rate": 10.35,
+      "mean_gap_pp": 7.266667
+    },
+    {
+      "year": 2026,
+      "months": 6,
+      "overall_mean_rate": 2.95,
+      "youth_mean_rate": 10.2,
+      "mean_gap_pp": 7.25
+    }
+  ],
+  "gap_sensitivity_15_30_pp": 3.3,
+  "snapshot_sha256": {
+    "lfs_month": "bf281b1529cbbafd175e9bd7dd696fea67a215db10b70e53f8f169d3e8b0811f",
+    "lfs_month_youth": "cd46cb132fdeaf6703f143924c5b9283df55db318dc75722f0578b8a88d588c5"
+  }
+}
